@@ -1,0 +1,304 @@
+/* Modern minimalist redesign with custom earthy palette */
+
+:root {
+  --color-bg: #efefe3;
+  --color-card: #f7f6ee;
+  --color-primary: #d96f2b;
+  --color-primary-hover: #b95c21;
+  --color-secondary: #b7a58f;
+  --color-soft: #cfd3be;
+  --color-border: #d8d2c7;
+  --color-text: #3e3e36;
+  --color-text-light: #6e6b63;
+  --color-success: #6f8b5e;
+  --shadow-soft: 0 2px 6px rgba(0, 0, 0, 0.04);
+  --radius: 12px;
+  --transition: all 0.2s ease;
+}
+
+/* Container */
+.deudores-container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: var(--color-bg);
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  margin-bottom: 32px;
+}
+
+.header h1 {
+  color: var(--color-text);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Filters */
+.filtros {
+  display: flex;
+  gap: 14px;
+  align-items: flex-end;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.grupo-filtro {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.grupo-filtro label {
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.grupo-filtro select {
+  padding: 11px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 0.96rem;
+  min-width: 180px;
+  cursor: pointer;
+  background: var(--color-card);
+  color: var(--color-text);
+  transition: var(--transition);
+}
+
+.grupo-filtro select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+/* Button */
+.btn-refrescar {
+  background: var(--color-primary);
+  color: white;
+  padding: 11px 22px;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-refrescar:hover {
+  background: var(--color-primary-hover);
+}
+
+/* Statistics */
+.estadisticas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.tarjeta-estadistica {
+  background: var(--color-card);
+  border-radius: 16px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: var(--shadow-soft);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.tarjeta-estadistica.riesgo {
+  background: #f5ebe4;
+  color: #9b4d2c;
+}
+
+.tarjeta-estadistica.monto {
+  background: #edf1e7;
+  color: #5c7350;
+}
+
+.tarjeta-estadistica .icono {
+  font-size: 2rem;
+}
+
+.tarjeta-estadistica .info h4 {
+  margin: 0;
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
+
+.tarjeta-estadistica .info p {
+  margin: 5px 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Table */
+.tabla-container {
+  background: var(--color-card);
+  border-radius: 16px;
+  overflow-x: auto;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--color-border);
+}
+
+.tabla-deudas {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-deudas th,
+.tabla-deudas td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tabla-deudas th {
+  background: var(--color-soft);
+  font-weight: 600;
+  color: var(--color-text);
+  font-size: 0.92rem;
+}
+
+.fila-deuda {
+  transition: var(--transition);
+}
+
+.fila-deuda:hover {
+  background: #f2f0e7;
+}
+
+/* User info */
+.deudor-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.deudor-info strong {
+  color: var(--color-text);
+}
+
+.deudor-info small {
+  color: var(--color-text-light);
+  font-size: 0.84rem;
+}
+
+.deudor-info .telefono {
+  color: var(--color-success);
+}
+
+/* Amount */
+.monto-deuda {
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+/* Description */
+.descripcion {
+  max-width: 250px;
+  color: var(--color-text-light);
+  font-size: 0.94rem;
+}
+
+/* Actions */
+.acciones {
+  white-space: nowrap;
+}
+
+/* Pay button */
+.btn-pagar {
+  background: var(--color-success);
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.btn-pagar:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Loading */
+.cargando {
+  text-align: center;
+  padding: 60px;
+  background: var(--color-card);
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+}
+
+.spinner {
+  border: 3px solid #e7e2d8;
+  border-top: 3px solid var(--color-primary);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+/* Empty state */
+.vacio {
+  text-align: center;
+  padding: 60px;
+  background: var(--color-card);
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+}
+
+.icono-vacio {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.vacio h3 {
+  color: var(--color-text);
+  margin-bottom: 10px;
+}
+
+.vacio p {
+  color: var(--color-text-light);
+}
+
+/* Animation */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .deudores-container {
+    padding: 16px;
+  }
+
+  .header h1 {
+    font-size: 1.6rem;
+  }
+
+  .tabla-deudas th,
+  .tabla-deudas td {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+
+  .tarjeta-estadistica {
+    padding: 18px;
+  }
+}
